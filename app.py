@@ -1,5 +1,5 @@
 def greet(name):
-    return "Hallo, %s!" % name
+    return "Hallo, %s! Willkommen." % name
 
 
 if __name__ == "__main__":
